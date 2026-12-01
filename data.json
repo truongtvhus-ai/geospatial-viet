@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-11-30T09:21:46+07:00",
+  "updated_at": "2026-12-02T00:09:00+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "5551d977d61589",
+      "title_original": "The GeoAI Leaderboard May Be Measuring the Wrong Thing",
+      "title_vi": "The GeoAI Leaderboard May Be Measuring the Wrong Thing",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-01",
+      "author": "Aleks Buczkowski",
+      "category": "GeoAI",
+      "url": "https://geoawesome.com/geoai-foundation-model-benchmark-compute-cost/",
+      "keywords": [
+        "GeoAI",
+        "benchmarking",
+        "Earth Observation"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "bf2105598064f8",
       "title_original": "SkySense Raises ¥150M to Build a Persistent Earth Observation Layer in the Stratosphere",
