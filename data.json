@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-02T00:09:00+07:00",
+  "updated_at": "2026-12-03T05:31:20+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "e2f1b556748eba",
+      "title_original": "[Report] Scaling Earth Observation Across the Enterprise: A New Practical Guide from Geoawesome and UP42",
+      "title_vi": "[Report] Scaling Earth Observation Across the Enterprise: A New Practical Guide from Geoawesome and UP42",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-02",
+      "author": "Muthu Kumar",
+      "category": "Viễn thám & EO",
+      "url": "https://geoawesome.com/report-scaling-earth-observation-across-the-enterprise-a-new-practical-guide-from-geoawesome-and-up42/",
+      "keywords": [
+        "Business",
+        "Featured",
+        "Space"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "5551d977d61589",
       "title_original": "The GeoAI Leaderboard May Be Measuring the Wrong Thing",
@@ -16,6 +35,41 @@
         "GeoAI",
         "benchmarking",
         "Earth Observation"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
+    {
+      "id": "6f73d3c4b0b4e0",
+      "title_original": "Beyond the instrument: Topcon’s bet on the future of geomatics",
+      "title_vi": "Beyond the instrument: Topcon’s bet on the future of geomatics",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-01",
+      "author": "Muthu Kumar",
+      "category": "Khác",
+      "url": "https://geoawesome.com/beyond-the-instrument-topcons-bet-on-the-future-of-geomatics/",
+      "keywords": [
+        "Business"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
+    {
+      "id": "4ed6a724471f9f",
+      "title_original": "Pléiades Neo Next: Redefining what’s possible in Earth observation",
+      "title_vi": "Pléiades Neo Next: Redefining what’s possible in Earth observation",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-01",
+      "author": "GeoawesomeTeam",
+      "category": "Viễn thám & EO",
+      "url": "https://geoawesome.com/pleiades-neo-next-redefining-whats-possible-in-earth-observation/",
+      "keywords": [
+        "Space",
+        "Airbus"
       ],
       "analysis": null,
       "source_basis": "unprocessed",
