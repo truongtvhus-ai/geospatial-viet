@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-03T05:31:20+07:00",
+  "updated_at": "2026-12-04T08:51:46+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "2b235ab69c47f7",
+      "title_original": "Community Review: 2027 Global Top 100 Geospatial Companies",
+      "title_vi": "Community Review: 2027 Global Top 100 Geospatial Companies",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-03",
+      "author": "Muthu Kumar",
+      "category": "Viễn thám & EO",
+      "url": "https://geoawesome.com/community-review-2027-global-top-100-geospatial-companies/",
+      "keywords": [
+        "Business",
+        "community review",
+        "Earth observation companies"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "e2f1b556748eba",
       "title_original": "[Report] Scaling Earth Observation Across the Enterprise: A New Practical Guide from Geoawesome and UP42",
