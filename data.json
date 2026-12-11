@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-10T22:10:04+07:00",
+  "updated_at": "2026-12-11T23:11:47+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "1a5a8a5a324959",
+      "title_original": "Hexagon’s Geopraevent Sale Shows Where the Value in Hazard Monitoring Lies",
+      "title_vi": "Hexagon’s Geopraevent Sale Shows Where the Value in Hazard Monitoring Lies",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-11",
+      "author": "Aleks Buczkowski",
+      "category": "Khác",
+      "url": "https://geoawesome.com/hexagon-geopraevent-geoterra-hazard-monitoring/",
+      "keywords": [
+        "Business",
+        "Acquisitions",
+        "Geopraevent"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
+    {
+      "id": "1beae47ebdd2de",
+      "title_original": "Can an LLM Understand an Unseen Place, or Is It Just Remembering the Map?",
+      "title_vi": "Can an LLM Understand an Unseen Place, or Is It Just Remembering the Map?",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-10",
+      "author": "Aleks Buczkowski",
+      "category": "GeoAI",
+      "url": "https://geoawesome.com/llm-geospatial-memory-spatial-generalization/",
+      "keywords": [
+        "GeoAI"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "2b235ab69c47f7",
       "title_original": "Community Review: 2027 Global Top 100 Geospatial Companies",
