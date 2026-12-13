@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-12T22:27:42+07:00",
+  "updated_at": "2026-12-13T21:15:19+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "807ffd63a6732b",
+      "title_original": "Mapbox Powers Hands-Free Cycling Navigation on Meta Ray-Ban Display Glasses",
+      "title_vi": "Mapbox Powers Hands-Free Cycling Navigation on Meta Ray-Ban Display Glasses",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-13",
+      "author": "Sebastian Walczak",
+      "category": "Khác",
+      "url": "https://geoawesome.com/mapbox-powers-hands-free-cycling-navigation-on-meta-ray-ban-display-glasses/",
+      "keywords": [
+        "Business",
+        "News",
+        "People"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "1a5a8a5a324959",
       "title_original": "Hexagon’s Geopraevent Sale Shows Where the Value in Hazard Monitoring Lies",
