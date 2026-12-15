@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-14T22:23:42+07:00",
+  "updated_at": "2026-12-16T03:06:35+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "5be885d5463d65",
+      "title_original": "Tech for Earth: Applications Describing the Entire Planet",
+      "title_vi": "Tech for Earth: Applications Describing the Entire Planet",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-14",
+      "author": "Sebastian Walczak",
+      "category": "Khác",
+      "url": "https://geoawesome.com/tech-for-earth-applications-describing-the-entire-planet/",
+      "keywords": [
+        "Ideas",
+        "Insights",
+        "News"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "807ffd63a6732b",
       "title_original": "Mapbox Powers Hands-Free Cycling Navigation on Meta Ray-Ban Display Glasses",
