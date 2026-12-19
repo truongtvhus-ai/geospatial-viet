@@ -1,8 +1,46 @@
 {
-  "updated_at": "2026-12-18T13:21:57+07:00",
+  "updated_at": "2026-12-19T12:59:29+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "664a026c4d9ede",
+      "title_original": "Planet Reports $107.1 Million in Quarterly Revenue, Up 32% Year Over Year",
+      "title_vi": "Planet Reports $107.1 Million in Quarterly Revenue, Up 32% Year Over Year",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-18",
+      "author": "Aleks Buczkowski",
+      "category": "Viễn thám & EO",
+      "url": "https://geoawesome.com/planet-financial-results-earth-observation-peer-comparison/",
+      "keywords": [
+        "Business",
+        "Featured",
+        "BlackSky"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
+    {
+      "id": "ea413d911c6ae6",
+      "title_original": "This Online Map Visualizes the Global Cartographic Community for ICC 2027",
+      "title_vi": "This Online Map Visualizes the Global Cartographic Community for ICC 2027",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-18",
+      "author": "Aleks Buczkowski",
+      "category": "Công nghệ GIS",
+      "url": "https://geoawesome.com/icc-2027-interactive-globe-cartographic-community/",
+      "keywords": [
+        "Events",
+        "Insights",
+        "cartography"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "5be885d5463d65",
       "title_original": "Tech for Earth: Applications Describing the Entire Planet",
