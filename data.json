@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-22T14:24:14+07:00",
+  "updated_at": "2026-12-23T13:57:41+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "a487e6c27c8423",
+      "title_original": "AI is the catalyst; uncertainty is the challenge; dependability is the solution",
+      "title_vi": "AI is the catalyst; uncertainty is the challenge; dependability is the solution",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-22",
+      "author": "Sam Lieff",
+      "category": "Viễn thám & EO",
+      "url": "https://geoawesome.com/ai-is-the-catalyst-uncertainty-is-the-challenge-dependability-is-the-solution/",
+      "keywords": [
+        "Contributing Writers",
+        "2027 Trends",
+        "Artificial Intelligence"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "664a026c4d9ede",
       "title_original": "Planet Reports $107.1 Million in Quarterly Revenue, Up 32% Year Over Year",
