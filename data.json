@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-29T14:57:43+07:00",
+  "updated_at": "2026-12-30T14:43:45+07:00",
   "status": "translated",
   "version": "3.0",
   "articles": [
+    {
+      "id": "b9ab4626871738",
+      "title_original": "Six Geospatial Trends Defining 2027, and the One Problem Holding Us Back",
+      "title_vi": "Six Geospatial Trends Defining 2027, and the One Problem Holding Us Back",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-29",
+      "author": "Muthu Kumar",
+      "category": "Khác",
+      "url": "https://geoawesome.com/six-geospatial-trends-defining-2027/",
+      "keywords": [
+        "Featured",
+        "Insights"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
+    {
+      "id": "26bf74920e45b8",
+      "title_original": "Where Will Tomorrow’s Fruit Grow? Inside Margins’ Bet on Rebuilding Agriculture’s Sweet Spots",
+      "title_vi": "Where Will Tomorrow’s Fruit Grow? Inside Margins’ Bet on Rebuilding Agriculture’s Sweet Spots",
+      "summary_vi": "Chưa có bản phân tích tiếng Việt; xem bài gốc.",
+      "published": "2026-12-29",
+      "author": "Muthu Kumar",
+      "category": "Khác",
+      "url": "https://geoawesome.com/where-will-tomorrows-fruit-grow-inside-margins-bet-on-rebuilding-agricultures-sweet-spots/",
+      "keywords": [
+        "People",
+        "Startups"
+      ],
+      "analysis": null,
+      "source_basis": "unprocessed",
+      "content_rights": "analysis_only",
+      "geo_perspective": null
+    },
     {
       "id": "a487e6c27c8423",
       "title_original": "AI is the catalyst; uncertainty is the challenge; dependability is the solution",
